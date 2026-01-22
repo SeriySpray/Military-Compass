@@ -1,0 +1,28 @@
+{
+	"schemaVersion": 1,
+	"id": "militarycompass",
+	"version": "1.0.0",
+	"name": "Military Compass",
+	"description": "Adds a military compass with gyroscope to the HUD, similar to Rust",
+	"authors": [
+		"MilitaryCompass"
+	],
+	"contact": {
+		"homepage": "",
+		"sources": ""
+	},
+	"license": "MIT",
+	"icon": "assets/militarycompass/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"com.militarycompass.MilitaryCompassClient"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.16.0",
+		"minecraft": "~1.20.1",
+		"java": ">=17",
+		"fabric-api": "*"
+	}
+}
